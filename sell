@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venta Moscú 10 - Casa en Venta</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+
+    .hero {
+      height: 100vh;
+      background-image: url('https://i.imgur.com/8zZKz7h.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: white;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      z-index: 1000;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div style="position: relative; z-index: 2; text-align: center; padding: 20px;">
+      <h1 style="font-size: 3.8rem; margin-bottom: 10px;">MOSCÚ 10</h1>
+      <p style="font-size: 1.6rem; margin-bottom: 15px;">Hermosa Residencia en Venta</p>
+      <div style="background: white; color: #1e40af; font-size: 2.6rem; font-weight: bold; padding: 12px 35px; border-radius: 12px; display: inline-block; margin: 10px 0;">
+        $3,100,000 MXN
+      </div>
+      <p style="font-size: 1.1rem; opacity: 0.9;">Antes: $3,400,000 MXN</p>
+    </div>
+  </header>
+
+  <!-- Dirección -->
+  <div style="background:#fff; padding:25px 0; text-align:center; border-bottom:2px solid #eee;">
+    <p style="font-size:1.2rem;">
+      <i class="fas fa-map-marker-alt" style="color:#ef4444; margin-right:8px;"></i>
+      <a href="https://maps.app.goo.gl/7AhaTA7mgL8Tun7z5" target="_blank" style="color:#1e40af; text-decoration:underline;">
+        Moscú 10, Guadalajara, Jalisco
+      </a>
+    </p>
+  </div>
+
+  <!-- Características -->
+  <section style="background:#fff; padding:50px 20px; text-align:center;">
+    <h2 style="font-size:2.3rem; margin-bottom:30px;">Residencia de 3 Recámaras</h2>
+    <div style="max-width:1100px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr)); gap:20px;">
+      <div style="background:#f8fafc; padding:25px; border-radius:12px;">
+        <i class="fas fa-bed" style="font-size:2.8rem; color:#2563eb;"></i>
+        <h3 style="font-size:2.2rem; margin:10px 0;">3</h3>
+        <p>Recámaras</p>
+      </div>
+      <div style="background:#f8fafc; padding:25px; border-radius:12px;">
+        <i class="fas fa-bath" style="font-size:2.8rem; color:#2563eb;"></i>
+        <h3 style="font-size:2.2rem; margin:10px 0;">2</h3>
+        <p>Baños completos</p>
+      </div>
+      <div style="background:#f8fafc; padding:25px; border-radius:12px;">
+        <i class="fas fa-car" style="font-size:2.8rem; color:#2563eb;"></i>
+        <h3 style="font-size:2.2rem; margin:10px 0;">2</h3>
+        <p>Cochera</p>
+      </div>
+      <div style="background:#f8fafc; padding:25px; border-radius:12px;">
+        <i class="fas fa-tree" style="font-size:2.8rem; color:#2563eb;"></i>
+        <h3 style="font-size:2.2rem; margin:10px 0;">✓</h3>
+        <p>Jardín + Patio</p>
+      </div>
+    </div>
+
+    <div style="max-width:800px; margin:40px auto; text-align:left; font-size:1.15rem;">
+      <ul style="columns:2; gap:30px; list-style:none;">
+        <li><strong>✓</strong> Área de TV</li>
+        <li><strong>✓</strong> Cocina integral</li>
+        <li><strong>✓</strong> Patio de servicio</li>
+        <li><strong>✓</strong> Sala</li>
+        <li><strong>✓</strong> Comedor</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section style="background:#f1f5f9; padding:50px 20px;">
+    <h2 style="text-align:center; font-size:2.4rem; margin-bottom:30px;">Galería de Fotos</h2>
+    <div class="gallery">
+      <img src="https://i.imgur.com/8zZKz7h.jpg" alt="Exterior">
+      <img src="https://i.imgur.com/YtsJIs8.jpg" alt="Cocina">
+      <img src="https://i.imgur.com/J2rzLie.jpg" alt="Recámara">
+      <img src="https://i.imgur.com/CWYho8o.jpg" alt="Baño 1">
+      <img src="https://i.imgur.com/evtx0cV.jpg" alt="Baño 2">
+      <img src="https://i.imgur.com/MsyynSg.jpg" alt="Sala">
+      <img src="https://i.imgur.com/u21iVXP.jpg" alt="Patio">
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section style="background:#1e40af; color:white; padding:70px 20px; text-align:center;">
+    <h2 style="font-size:2.4rem; margin-bottom:20px;">¿Te interesa esta casa?</h2>
+    <p style="font-size:1.3rem; margin-bottom:30px;">Contáctame por WhatsApp</p>
+    <a href="https://wa.me/3311854720?text=Hola,%20me%20interesa%20la%20casa%20de%20Mosc%C3%BA%2010" target="_blank" 
+       style="background:#25D366; color:white; padding:16px 35px; border-radius:50px; text-decoration:none; font-size:1.4rem; display:inline-flex; align-items:center; gap:12px;">
+      <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+    </a>
+  </section>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/3311854720?text=Hola,%20me%20interesa%20la%20casa%20de%20Mosc%C3%BA%2010" 
+     target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+</html>
